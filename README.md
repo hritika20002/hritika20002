@@ -25,9 +25,11 @@
 <a href="https://rihriportfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Explore-17191D?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-<a href="https://github.com/hritika20002/hritika20002/blob/main/Resume.pdf">
+
+<a href="https://github.com/hritika20002/hritika20002/blob/main/Hritika_Sharma_Resume.pdf">
   <img src="https://img.shields.io/badge/Resume-View-5666A6?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"/>
 </a>
+
 
 </div>
 
@@ -208,7 +210,8 @@ Open to full-time, remote and hybrid opportunities across Ontario, Canada.
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/hritikasharma2002/) · [Portfolio](https://rihriportfolio.vercel.app/) · [Research](https://arxiv.org/abs/2609.21663) · [Resume](https://github.com/hritika20002/hritika20002/blob/main/Resume.pdf) ·
+[LinkedIn](https://www.linkedin.com/in/hritikasharma2002/) · [Portfolio](https://rihriportfolio.vercel.app/) · [Research](https://arxiv.org/abs/2609.21663) ·
+[Resume](https://github.com/hritika20002/hritika20002/blob/main/Hritika_Sharma_Resume.pdf)·
 [Email](https://mail.google.com/mail/?view=cm&fs=1&to=hrisharma2002@gmail.com)
 
 
