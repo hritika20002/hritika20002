@@ -14,9 +14,11 @@
 
 <br/>
 
-<a href="mailto:hrisharma2002@gmail.com">
+
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hrisharma2002@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+
 <a href="https://www.linkedin.com/in/hritikasharma2002/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
@@ -206,7 +208,9 @@ Open to full-time, remote and hybrid opportunities across Ontario, Canada.
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/hritikasharma2002/) · [Portfolio](https://rihriportfolio.vercel.app/) · [Research](https://arxiv.org/abs/2609.21663) · [Resume](https://github.com/hritika20002/hritika20002/blob/main/Resume.pdf) · [Email](mailto:hrisharma2002@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/hritikasharma2002/) · [Portfolio](https://rihriportfolio.vercel.app/) · [Research](https://arxiv.org/abs/2609.21663) · [Resume](https://github.com/hritika20002/hritika20002/blob/main/Resume.pdf) ·
+[Email](https://mail.google.com/mail/?view=cm&fs=1&to=hrisharma2002@gmail.com)
+
 
 <br/>
 
