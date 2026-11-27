@@ -5,16 +5,16 @@
 
 # Hi, I'm Hritika Sharma 👋
 
-### AI Evaluation · ML Research · NLP · Data Analytics
+### Data Analytics · Quality Assurance · AI Evaluation
 
-**Computer Science Graduate | Python · SQL · Power BI · Human-Aligned AI Evaluation**
+**Python · SQL · Power BI · Excel · Data Quality**
 
 📍 Mississauga, Ontario, Canada  
 🎓 BSc (Hons) Computer Science — Algoma University
 
 <br/>
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=hrisharma2002@gmail.com">
+<a href="mailto:hrisharma2002@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://www.linkedin.com/in/hritikasharma2002/">
@@ -33,17 +33,103 @@
 
 ## ✦ About Me
 
-I'm a Computer Science graduate with research experience in **automatic speech recognition (ASR), human-annotated datasets, data validation, and evaluation of machine-generated outputs**.
+I'm a Computer Science graduate with hands-on experience in **data analysis, quality assurance, data validation, AI evaluation, and research**.
 
-My work connects three areas:
+My work focuses on transforming complex datasets into meaningful insights, investigating data inconsistencies, and improving the reliability of data-driven systems.
 
-- **AI Evaluation & NLP:** Human-aligned evaluation, rubric-based response assessment, multilingual quality analysis, and error identification.
-- **ML Research:** Speech-recognition evaluation, annotation analysis, research data validation, metric comparison, and reproducible experimentation.
-- **Data Analytics:** Python, SQL, PostgreSQL, Power BI, data cleaning, exploratory analysis, KPI reporting, and dashboard development.
+- **Data Analytics & Business Intelligence:** Python, SQL, PostgreSQL, Excel, Power BI, exploratory data analysis, and KPI reporting.
+- **Data Quality & Quality Assurance:** Data cleaning, data validation, error analysis, software testing, regression testing, and technical documentation.
+- **AI Evaluation & Research:** Model evaluation, NLP, human-aligned evaluation, rubric-based assessment, and statistical analysis.
 
-As an Undergraduate Research Assistant at **Algoma University (May 2025 – September 2026)**, I worked with speech-recognition research datasets, human annotations, evaluation results, and research documentation.
+Previously, I worked as a Research Assistant at Algoma University and an AI Evaluation Contributor at Handshake AI.
 
-I enjoy investigating why a system produces a particular result, identifying inconsistencies, and translating complex data into clear, useful findings.
+---
+
+## 📌 Portfolio Highlights
+
+| 500,269 | 36,189 | 7.81M | 71 |
+| :---: | :---: | :---: | :---: |
+| Service requests analyzed | Malformed records repaired | Bike Share trips analyzed | Automated tests passed |
+
+---
+
+## 🚀 Featured Projects
+
+### 🏙️ Toronto 311 Service Request Analysis
+
+**500,269 Records | Python · PostgreSQL · SQL · Power BI**
+
+End-to-end operational analysis of Toronto's public 311 service-request data.
+
+- Repaired and validated **36,189 malformed source records**, preserving all 500,269 rows.
+- Developed a PostgreSQL staging and analytical workflow.
+- Applied SQL CTEs, window functions, ranking, aggregations, and views.
+- Investigated service demand by month, division, request type, ward, and status.
+- Built a two-page interactive Power BI dashboard for operational reporting.
+- Identified a February demand spike associated with winter-service requests.
+
+**[Explore Project →](https://github.com/hritika20002/toronto_311_service_requests)**
+
+---
+
+### 📊 Sales & Operations Performance Dashboard
+
+**Power BI · Power Query · DAX · Excel**
+
+Interactive business intelligence dashboard using 650 synthetic Canadian sales records.
+
+- Analyzed revenue, profitability, and product performance.
+- Developed operational KPIs and interactive visualizations.
+- Examined regional sales trends and delivery performance.
+- Used Power Query and DAX to prepare data and calculate business metrics.
+
+**[Explore Project →](https://github.com/hritika20002/power-bi-sales-operations-dashboard)**
+
+---
+
+### 🚲 Toronto Bike Share 2025 Analysis
+
+**7.81M Trips | Python · Pandas · Matplotlib · EDA**
+
+Large-scale exploratory data analysis of Toronto Bike Share trip records.
+
+- Combined and analyzed 12 monthly datasets.
+- Investigated seasonal demand, station usage, and trip durations.
+- Compared Member and Casual rider behavior.
+- Examined commuting patterns and weekend usage.
+- Investigated data-quality issues involving daylight-saving-time transitions.
+
+**[Explore Project →](https://github.com/hritika20002/toronto_bikeshare)**
+
+---
+
+### 🎮 Please Remain Relevant
+
+**TypeScript · Next.js · Vitest · Software Testing**
+
+Browser-based arcade survival game demonstrating application development, functional testing, and software quality assurance.
+
+- Defined gameplay requirements and expected system behavior.
+- Tested movement, collision detection, scoring, and game state transitions.
+- Verified edge cases and regression behavior.
+- Achieved 71 passing automated tests across seven test files.
+
+**[Explore Project →](https://github.com/hritika20002/PRR)**
+
+---
+
+### 🌐 English–Nepali AI Response Evaluation
+
+**Python · Pandas · AI Evaluation · Data Validation**
+
+Independent pilot study examining AI-generated response quality across English and Nepali.
+
+- Evaluated 10 AI responses using predefined assessment criteria.
+- Examined factual consistency, instruction adherence, and language quality.
+- Organized evaluation results for structured comparison.
+- Documented observations and pilot limitations.
+
+**[Explore Project →](https://github.com/hritika20002/nepal-multilingual-ai-evaluation)**
 
 ---
 
@@ -53,139 +139,66 @@ I enjoy investigating why a system produces a particular result, identifying inc
 
 **First Author · arXiv Preprint · 2026**
 
-Research examining how automatic speech-recognition evaluation metrics relate to human judgments of transcription quality.
+Research examining how automatic speech recognition evaluation metrics align with human judgments of transcription quality.
 
-My research-related work has included:
+Research responsibilities included:
 
-- Cleaning and validating human-annotated research datasets.
-- Investigating inconsistencies, missing values, and unexpected experimental results.
-- Analyzing evaluation results using Python and Pandas.
-- Examining speech-recognition metrics and human preference patterns.
-- Supporting reproducible processing, result verification, and documentation.
+- Cleaning and validating human-annotated datasets.
+- Investigating inconsistent annotations, missing values, and unexpected experimental results.
+- Performing exploratory data analysis and statistical evaluation.
+- Comparing speech recognition metrics against human preferences.
+- Supporting reproducible workflows and technical documentation.
 
-**Focus:** Human-Aligned Evaluation · ASR · NLP · Semantic Metrics · Research Data Quality
+**Python · Pandas · Statistical Analysis · Data Quality · NLP · ASR**
 
 📄 **[Read the arXiv Preprint](https://arxiv.org/abs/2609.21663)**
 
 ---
 
-## 🚀 Featured Projects
-
-### 🌐 English–Nepali AI Response Evaluation
-
-**Independent Pilot · 10 AI Responses**
-
-A small-scale, rubric-based evaluation exercise exploring how AI-generated responses can be assessed across English and Nepali.
-
-**Python · Pandas · Multilingual NLP · AI Evaluation · Data Quality**
-
-- Evaluated a pilot set of 10 responses using defined assessment criteria.
-- Examined response quality, linguistic appropriateness, and potential evaluation inconsistencies.
-- Organized evaluation results for comparison and review.
-- Documented observations and pilot limitations.
-
-**[Explore Project →](https://github.com/hritika20002/nepal-multilingual-ai-evaluation)**
-
----
-
-### 🏙️ Toronto 311 Service Request Analysis
-
-**500,269 Records · Python · PostgreSQL · SQL · Power BI**
-
-End-to-end operational analysis of Toronto's public 311 service-request data.
-
-- Repaired and validated **36,189 malformed source records**, preserving all 500,269 rows.
-- Developed a PostgreSQL staging and analytical workflow.
-- Applied SQL CTEs, window functions, ranking, and views.
-- Investigated service demand by month, division, request type, ward, and status.
-- Built a two-page Power BI dashboard for operational reporting.
-- Identified a February demand spike associated with winter-service requests.
-
-**[Explore Project →](https://github.com/hritika20002/toronto_311_service_requests)**
-
----
-
-### 🚲 Toronto Bike Share 2025 Analysis
-
-**7.81M Trips · Python · Pandas · Matplotlib · EDA**
-
-Analyzed 12 months of Toronto Bike Share trip records to investigate ridership patterns and data quality.
-
-- Combined and analyzed 12 monthly datasets.
-- Investigated seasonal demand, station usage, and trip durations.
-- Compared Member and Casual rider behaviors.
-- Explored commuting patterns and weekend usage.
-- Investigated data-quality issues involving daylight-saving-time transitions.
-
-**[Explore Project →](https://github.com/hritika20002/toronto_bikeshare)**
-
----
-
 ## 🧪 Additional Technical Projects
 
-### 🎙️ ASR Transcript Analyzer
-
-Python-based tool for comparing generated transcripts with reference text, including Word Error Rate (WER) calculation and structured evaluation results.
-
-**Python · ASR · Text Processing · Evaluation**
-
-**[Explore Project →](https://github.com/hritika20002/transcript_analyzer)**
-
-### 📊 Sales & Operations Performance Dashboard
-
-Interactive Power BI dashboard using **650 synthetic Canadian sales records**, with reporting on revenue, profitability, product performance, regional trends, and delivery operations.
-
-**Power BI · Power Query · DAX · Excel**
-
-**[Explore Project →](https://github.com/hritika20002/power-bi-sales-operations-dashboard)**
-
-### 💳 Credit Card Fraud Analysis & Model Evaluation
-
-ML experimentation on highly imbalanced transaction data, comparing Logistic Regression and Random Forest using precision, recall, F1-score, and ROC-AUC.
-
-**Python · Pandas · NumPy · scikit-learn**
-
-**[Explore Project →](https://github.com/hritika20002/ml-experiment-tracker)**
-
-### 🧠 AI Mood Analyzer
-
-Full-stack NLP project for classifying text sentiment using a scikit-learn backend and a React interface.
-
-**Python · scikit-learn · Flask · React**
-
-**[Explore Project →](https://github.com/hritika20002/AI-MOOD-ANALYZER)**
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Credit Card Fraud Analysis](https://github.com/hritika20002/ml-experiment-tracker) | Classification model evaluation on highly imbalanced transaction data | Python, scikit-learn, Pandas |
+| [ASR Transcript Analyzer](https://github.com/hritika20002/transcript_analyzer) | Transcript comparison and Word Error Rate calculation | Python, NLP |
+| [AI Mood Analyzer](https://github.com/hritika20002/AI-MOOD-ANALYZER) | Full-stack sentiment classification application | Python, Flask, React |
 
 ---
 
 ## 🛠️ Technical Toolkit
 
-**AI Evaluation & NLP**  
-`Rubric-Based Evaluation` `Human-Aligned Evaluation` `Multilingual NLP` `ASR Evaluation` `Error Analysis` `Annotation Quality`
+**Data Analytics & Programming**
 
-**Programming & Data Analysis**  
-`Python` `SQL` `Pandas` `NumPy` `Exploratory Data Analysis` `Data Validation`
+`Python` `SQL` `Pandas` `NumPy` `Microsoft Excel` `Statistical Analysis` `Exploratory Data Analysis`
 
-**Machine Learning & Research**  
-`scikit-learn` `Model Evaluation` `Research Documentation` `Reproducible Workflows` `Statistical Analysis`
+**Business Intelligence & Reporting**
 
-**Business Intelligence**  
-`Power BI` `Power Query` `DAX` `Excel` `KPI Reporting` `Dashboard Development`
+`Power BI` `Power Query` `DAX` `KPI Reporting` `Dashboard Development` `Data Visualization`
 
-**Databases & Development Tools**  
-`PostgreSQL` `MySQL` `Jupyter Notebook` `Git` `GitHub` `VS Code`
+**Data Quality & Quality Assurance**
+
+`Data Cleaning` `Data Validation` `Data Quality` `Manual Testing` `Regression Testing` `Error Analysis` `Technical Documentation`
+
+**Databases & Development Tools**
+
+`PostgreSQL` `MySQL` `Git` `GitHub` `Jupyter Notebook` `VS Code`
+
+**Artificial Intelligence & Research**
+
+`AI Evaluation` `NLP` `Model Evaluation` `Machine Learning` `scikit-learn` `Rubric-Based Evaluation` `ASR`
 
 ---
 
 ## 🎯 Areas of Interest
 
-I'm interested in opportunities involving:
+- Data Analytics
+- Quality Assurance
+- Data Quality & Validation
+- Business Intelligence & Reporting
+- Data Operations
+- AI Evaluation
 
-- AI Response Evaluation & Quality Assurance
-- Human-Aligned AI and NLP Evaluation
-- ML Research Support and Research Data Quality
-- Data Analytics, Business Intelligence, and Reporting
-
-My goal is to contribute to systems and decisions that are **accurate, measurable, understandable, and useful to people**.
+Open to full-time, remote and hybrid opportunities across Ontario, Canada.
 
 ---
 
@@ -193,10 +206,10 @@ My goal is to contribute to systems and decisions that are **accurate, measurabl
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/hritikasharma2002/) · [Portfolio](https://hrihriportfolio.vercel.app/) · [Research](https://arxiv.org/abs/2609.21663) · [Resume](https://github.com/hritika20002/hritika20002/blob/main/Resume.pdf) · [Email](mailto:hrisharma2002@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/hritikasharma2002/) · [Portfolio](https://rihriportfolio.vercel.app/) · [Research](https://arxiv.org/abs/2609.21663) · [Resume](https://github.com/hritika20002/hritika20002/blob/main/Resume.pdf) · [Email](mailto:hrisharma2002@gmail.com)
 
 <br/>
 
-*Making AI evaluation more human-aligned and data more meaningful.*
+*Turning complex data into reliable insights.*
 
 </div>
